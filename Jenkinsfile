@@ -19,7 +19,7 @@ pipeline {
         // PART 1: BUILD SERVER
         stage('Build Server Tasks') {
             agent {
-                label 'Build-server'
+                label 'build-server'
             }
 
             stages {
@@ -65,7 +65,7 @@ pipeline {
         // PART 2: DEPLOYMENT SERVER
         stage('Deployment Server Tasks') {
             agent {
-                label 'deployment-server'
+                label 'deploy-server'
             }
 
             stages {
