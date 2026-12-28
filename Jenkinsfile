@@ -4,9 +4,9 @@ pipeline {     agent none                      // No default agent. Each part pi
     options {         skipDefaultCheckout(true)   // We do our own Checkout stage.     }
     environment {
         DOCKERHUB_USERNAME      = 'thaha22'
-        DOCKERHUB_REPOSITORY    = 'thaha22/company-website'
+        DOCKERHUB_REPOSITORY    = 'company-website'
         DOCKERHUB_CREDENTIAL_ID = 'dockerhub-credentials'
-        GITHUB_REPOSITORY_URL   = 'GITHUB_REPOSITORY_URL'
+        GITHUB_REPOSITORY_URL   = 'https://github.com/Thahanp/Company-website.git'
         IMAGE_NAME              = "${DOCKERHUB_USERNAME}/${DOCKERHUB_REPOSITORY}"
         CONTAINER_NAME          = 'company-website'
     }     stages {
